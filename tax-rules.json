@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "updated": "2026-12-02",
+  "pausal": {
+    "HR": {
+      "2026": {
+        "source": "Porezna uprava, godišnji paušalni dohodak; NN 150/2025",
+        "limit": 60000,
+        "taxRate": 0.12,
+        "assistedAreaDiscount": 0.25,
+        "monthlyContributions": 290.98,
+        "sideContributionRate": 0.175,
+        "brackets": [
+          { "upTo": 11300, "income": 1695, "yearlyTax": 203.40, "sideContributions": 296.64 },
+          { "upTo": 15300, "income": 2295, "yearlyTax": 275.40, "sideContributions": 401.64 },
+          { "upTo": 19900, "income": 2985, "yearlyTax": 358.20, "sideContributions": 522.39 },
+          { "upTo": 30600, "income": 4590, "yearlyTax": 550.80, "sideContributions": 803.25 },
+          { "upTo": 40000, "income": 6000, "yearlyTax": 720.00, "sideContributions": 1050.00 },
+          { "upTo": 50000, "income": 7500, "yearlyTax": 900.00, "sideContributions": 1312.50 },
+          { "upTo": 60000, "income": 9000, "yearlyTax": 1080.00, "sideContributions": 1575.00 }
+        ]
+      }
+    }
+  }
+}
